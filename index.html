@@ -19,6 +19,7 @@
       <li><a href="#about">About</a></li>
       <li><a href="#research">Research</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#gallery">Gallery</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -33,7 +34,7 @@
   <div class="hero-grid">
     <div>
       <div class="eyebrow">Koronadal City, South Cotabato, PH</div>
-      <h1>Computer science, <em>shipped end to end</em> — systems, apps, and research.</h1>
+      <h1>Systems, shipped.<br><span class="soft">Research, in progress.</span></h1>
       <p class="lede">4th-year CS student at Notre Dame of Marbel University. I build distributed systems and apps for coursework and write literature reviews for my thesis. This page is a running log of that work.</p>
 
       <div class="status-strip">
@@ -58,6 +59,27 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M21 16l-4.5-4.5a2 2 0 0 0-2.8 0L5 20"/></svg>
       </div>
       <p>Photo slot ready — drop yours in whenever</p>
+    </div>
+  </div>
+</section>
+
+<section id="stats" class="stats-section">
+  <div class="stats-row">
+    <div class="stat">
+      <div class="stat-num">4<span class="soft-num">+</span></div>
+      <div class="stat-label">Projects Shipped</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">3</div>
+      <div class="stat-label">Thesis Research Tracks</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">13<span class="soft-num">+</span></div>
+      <div class="stat-label">Papers Reviewed</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">4th</div>
+      <div class="stat-label">Year Standing</div>
     </div>
   </div>
 </section>
@@ -165,6 +187,38 @@
   </div>
 </section>
 
+<section id="gallery">
+  <div class="sec-head">
+    <h2>Gallery</h2>
+    <span class="count">Screenshots &amp; previews</span>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-tile" data-label="Axonix — dashboard"></div>
+    <div class="gallery-tile" data-label="Trusted Midman — earnings view"></div>
+    <div class="gallery-tile" data-label="FIXR — mobile UI"></div>
+    <div class="gallery-tile" data-label="OrbitX — syntax sample"></div>
+    <div class="gallery-tile" data-label="Thesis — lit review table"></div>
+    <div class="gallery-tile" data-label="Add another"></div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <div class="sec-head">
+    <h2>What people say</h2>
+    <span class="count">From teammates &amp; collaborators</span>
+  </div>
+  <div class="testimonial-card placeholder">
+    <p class="quote">"Add a real quote from a teammate, professor, or collaborator here — something specific about working with you."</p>
+    <div class="testimonial-who">
+      <div class="avatar">?</div>
+      <div>
+        <div class="who-name">Name</div>
+        <div class="who-role">Role · Project</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="skills">
   <div class="sec-head">
     <h2>Toolbox</h2>
@@ -187,12 +241,36 @@
 <footer id="contact">
   <div class="eyebrow">Contact</div>
   <h2>Open to internship and thesis-related conversations.</h2>
-  <p>Swap the email below for your real one before publishing — this is a starting template built around what you've been working on.</p>
-  <div class="contact-row">
-    <a href="mailto:youremail@example.com">Email</a>
-    <a href="https://github.com/peacheese13" target="_blank" rel="noopener">GitHub</a>
-    <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+  <p>Fill out the form and it'll open your email client with everything pre-filled — or just use the links below.</p>
+
+  <div class="contact-layout">
+    <div class="contact-info">
+      <div class="info-block">
+        <span class="k">Email</span>
+        <span class="v">youremail@example.com</span>
+      </div>
+      <div class="info-block">
+        <span class="k">Location</span>
+        <span class="v">Koronadal City, South Cotabato, PH</span>
+      </div>
+      <div class="contact-row">
+        <a href="mailto:youremail@example.com">Email</a>
+        <a href="https://github.com/peacheese13" target="_blank" rel="noopener">GitHub</a>
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <div class="form-row">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+      </div>
+      <input type="text" name="subject" placeholder="Subject">
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
   </div>
+
   <div class="foot-note">Built for Lols · Koronadal City, PH</div>
 </footer>
 

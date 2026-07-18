@@ -21,3 +21,17 @@
     entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
   }, { threshold: 0.08 });
   items.forEach(el => io.observe(el));
+
+  const contactForm = document.getElementById('contactForm');
+  if(contactForm){
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = new FormData(contactForm);
+      const name = data.get('name') || '';
+      const email = data.get('email') || '';
+      const subject = data.get('subject') || 'Portfolio contact';
+      const message = data.get('message') || '';
+      const body = `From: ${name} (${email})\n\n${message}`;
+      window.location.href = `mailto:youremail@example.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+  }
